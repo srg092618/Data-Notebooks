@@ -28,4 +28,4 @@ The notebooks were run in Google Colab and read their CSV files from Google Driv
 
 ## Author
 
-Steven Goncalves, data scientist. Portfolio: [srgportfol.io](https://srgportfol.io).
+Steven Gonçalves, data scientist. Portfolio: [srgportfol.io](https://srgportfol.io).
